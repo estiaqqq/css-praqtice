@@ -1,0 +1,20 @@
+body {
+    border: 100px solid rgba(66, 81, 136, 0.592);
+    align-items: center;
+    box-shadow: 100px 100px 10px red;
+    text-align: center;
+    margin: 200px;
+    padding: 100px;
+
+}
+
+#div1 {
+    text-align: center;
+    height: 100px;
+    width: 100px;
+    margin: 20px;
+    padding: 10px;
+    border: 10px solid black;
+    box-shadow: 10px 10px 10px gray;
+    border-radius: 10px 10000px 10px 10000px;
+}
